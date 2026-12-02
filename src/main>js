@@ -1,0 +1,8 @@
+export default async ({ req, res, log, error }) => {
+  log("Jazireh API is running");
+
+  return res.json({
+    ok: true,
+    message: "Jazireh API is ready"
+  });
+};
